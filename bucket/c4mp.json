@@ -1,12 +1,12 @@
 {
-    "version": "0.14.0",
+    "version": "0.15.0",
     "description": "Zoomable C4 architecture map you and your AI agents share: plan, code and board",
     "homepage": "https://github.com/tgsoon2002/c4mp",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tgsoon2002/c4mp-releases/releases/download/v0.14.0/c4mp-0.14.0-windows-x64.exe#/c4mp.exe",
-            "hash": "03077cd859afffc6975d7214556d6ef06ad5bf88898d7892667ec335c04bdc60"
+            "url": "https://github.com/tgsoon2002/c4mp-releases/releases/download/v0.15.0/c4mp-0.15.0-windows-x64.exe#/c4mp.exe",
+            "hash": "af162e86fe310a470580f5dee248d62252fc127b0acb4564fdf95edacf3a022b"
         }
     },
     "bin": "c4mp.exe",
